@@ -2,7 +2,7 @@
 
 Personal portfolio: Business & Data Analyst · IT Support · London, UK.
 
-Live: https://shubhammahajan95516.github.io
+Live: https://shubhammahajan95516.github.io/shubham-portfolio/
 
 - `index.html` – the whole site (3D background and globe are plain WebGL, no libraries)
 - `assets/` – photo, project screenshots and CV (`Shubham_Mahajan_CV.pdf`)
